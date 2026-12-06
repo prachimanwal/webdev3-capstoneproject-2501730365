@@ -1,0 +1,13 @@
+{
+  "name": "stagepass-prachi-2501730365",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StagePass — Event Management & Ticket Booking System (Full Stack Capstone Project by Prachi Manwal, Roll No: 2501730365)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build"
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="cmbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#881337"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#cmbg)"/>
+  <rect x="275" y="115" width="250" height="165" rx="18" fill="#0F172A" stroke="#FDA4AF" stroke-width="3"/>
+  <circle cx="345" cy="195" r="32" fill="none" stroke="#FB7185" stroke-width="4"/>
+  <circle cx="455" cy="195" r="32" fill="none" stroke="#FB7185" stroke-width="4"/>
+  <polygon points="392,180 392,212 418,196" fill="#FFF"/>
+  <text x="400" y="355" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="34" font-weight="800" letter-spacing="3">FILM FESTIVAL GALA</text>
+  <text x="400" y="395" text-anchor="middle" fill="#FFE4E6" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="5">4K DOLBY VISION PREMIERE</text>
+</svg>

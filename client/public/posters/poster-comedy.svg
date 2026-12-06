@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#701A75"/>
+      <stop offset="100%" stop-color="#BE185D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#cbg)"/>
+  <circle cx="400" cy="195" r="110" fill="#F43F5E" opacity="0.22"/>
+  <rect x="378" y="125" width="44" height="85" rx="22" fill="#FFF1F2"/>
+  <path d="M356 185 A44 44 0 0 0 444 185" fill="none" stroke="#FDE047" stroke-width="6" stroke-linecap="round"/>
+  <line x1="400" y1="229" x2="400" y2="270" stroke="#FDE047" stroke-width="6" stroke-linecap="round"/>
+  <line x1="370" y1="270" x2="430" y2="270" stroke="#FDE047" stroke-width="6" stroke-linecap="round"/>
+  <text x="195" y="150" fill="#FDE047" font-family="system-ui, sans-serif" font-size="38" font-weight="800" opacity="0.45">HA!</text>
+  <text x="545" y="250" fill="#FBCFE8" font-family="system-ui, sans-serif" font-size="34" font-weight="800" opacity="0.45">HAHA!</text>
+  <text x="400" y="355" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="34" font-weight="800" letter-spacing="3">STAND-UP SPECIAL</text>
+  <text x="400" y="395" text-anchor="middle" fill="#FDE047" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="5">UNCENSORED COMEDY NIGHT</text>
+</svg>

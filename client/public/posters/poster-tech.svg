@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#tbg)"/>
+  <g stroke="#38BDF8" stroke-width="1.5" opacity="0.22">
+    <line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="200" x2="800" y2="200"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="160" y1="0" x2="160" y2="500"/><line x1="320" y1="0" x2="320" y2="500"/><line x1="480" y1="0" x2="480" y2="500"/><line x1="640" y1="0" x2="640" y2="500"/>
+  </g>
+  <rect x="295" y="120" width="210" height="150" rx="16" fill="#0F172A" fill-opacity="0.85" stroke="#5EEAD4" stroke-width="3"/>
+  <text x="400" y="210" text-anchor="middle" fill="#5EEAD4" font-family="monospace" font-size="52" font-weight="800">&lt;/&gt;</text>
+  <text x="400" y="355" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="34" font-weight="800" letter-spacing="3">TECH &amp; AI SUMMIT</text>
+  <text x="400" y="395" text-anchor="middle" fill="#99F6E4" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="5">HANDS-ON DEV WORKSHOP</text>
+</svg>
